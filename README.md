@@ -459,3 +459,16 @@ MIT License — see [LICENSE](LICENSE) file for details.
 ---
 
 *Built with ❤️ for Nigerian entrepreneurs and small businesses*
+
+---
+
+## 🔄 Changelog
+
+### v1.0.0 — 2026-02-21 (Initial Release)
+- Complete production-ready full-stack SmartInvoice SaaS
+- Backend: Node.js + Express REST API with 14 models
+- Frontend: Next.js 14 web app with 10+ pages
+- Mobile: React Native app with 10 screens
+- Database: MySQL 8.0 schema with 15 tables
+- Docker: Full Compose stack with Nginx, Redis
+- Payment: Paystack, Flutterwave, Monnify integrations
